@@ -1,0 +1,54 @@
+{
+  "brand": {
+    "name": "Army Org",
+    "tagline": "Unified command for personnel, weapons, and vehicles",
+    "logoUrl": null
+  },
+  "navLinks": [
+    {
+      "key": "home",
+      "href": "/"
+    },
+    {
+      "key": "dashboard",
+      "href": "/dashboard"
+    },
+    {
+      "key": "personnel",
+      "href": "/personnel"
+    },
+    {
+      "key": "weapons",
+      "href": "/weapons"
+    }
+  ],
+  "primaryCta": {
+    "key": "primary",
+    "href": "/login"
+  },
+  "footerColumns": [
+    {
+      "key": "modules",
+      "links": [
+        { "key": "dashboard", "href": "/dashboard" },
+        { "key": "personnel", "href": "/personnel" },
+        { "key": "weapons", "href": "/weapons" },
+        { "key": "vehicles", "href": "/vehicles" }
+      ]
+    },
+    {
+      "key": "operations",
+      "links": [
+        { "key": "reports", "href": "/reports" },
+        { "key": "settings", "href": "/settings" },
+        { "key": "login", "href": "/login" }
+      ]
+    }
+  ],
+  "socialLinks": [],
+  "motion": {
+    "intensity": 2
+  },
+  "navbarVariant": "split",
+  "footerVariant": "columns"
+}

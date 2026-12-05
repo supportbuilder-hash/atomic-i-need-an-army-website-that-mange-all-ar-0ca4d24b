@@ -1,0 +1,697 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "dashboard": "Panel de control",
+    "personnel": "Personal",
+    "weapons": "Armas"
+  },
+  "cta": {
+    "primary": "Iniciar sesión"
+  },
+  "footer": {
+    "tagline": "Comando unificado para personal, armas y vehículos",
+    "rights": "Todos los derechos reservados.",
+    "columns": {
+      "modules": "Módulos",
+      "operations": "Operaciones"
+    },
+    "links": {
+      "dashboard": "Panel de control",
+      "personnel": "Personal",
+      "weapons": "Inventario de armas",
+      "vehicles": "Flota de vehículos",
+      "reports": "Reportes",
+      "settings": "Configuración",
+      "login": "Iniciar sesión"
+    }
+  },
+  "login": {
+    "eyebrow": "Acceso seguro",
+    "title": "Inicia sesión en Comando de Organización Militar",
+    "subtitle": "Ingresa tus credenciales para acceder al panel unificado de operaciones de personal, armas y vehículos.",
+    "backHome": "Volver al inicio",
+    "form": {
+      "emailLabel": "Correo electrónico",
+      "emailPlaceholder": "tu@orgmilitar.mil",
+      "passwordLabel": "Contraseña",
+      "passwordPlaceholder": "Ingresa tu contraseña",
+      "showPassword": "Mostrar contraseña",
+      "hidePassword": "Ocultar contraseña",
+      "roleLabel": "Iniciar sesión como",
+      "roleHint": "Esta selección personaliza tu vista del panel después de iniciar sesión.",
+      "submit": "Iniciar sesión",
+      "submitLoading": "Verificando credenciales...",
+      "errorRequired": "Por favor ingresa tu correo electrónico y contraseña.",
+      "errorEmail": "Por favor ingresa un correo electrónico válido."
+    },
+    "demo": {
+      "title": "Entorno de demostración",
+      "body": "Cualquier combinación de correo electrónico y contraseña te permitirá iniciar sesión. Esta vista previa no almacena ni verifica credenciales reales."
+    },
+    "roles": [
+      {
+        "value": "admin",
+        "label": "Administrator"
+      },
+      {
+        "value": "officer",
+        "label": "Officer"
+      },
+      {
+        "value": "staff",
+        "label": "General Staff"
+      }
+    ]
+  },
+  "personnel": {
+    "hero": {
+      "eyebrow": "Registro de Personal",
+      "title": "Administra cada soldado bajo tu mando",
+      "subtitle": "Busca, filtra y revisa registros de servicio en todas las unidades. Mantén los datos de rango, rol y estado precisos y actualizados."
+    },
+    "filters": {
+      "searchPlaceholder": "Buscar por nombre o ID",
+      "rankLabel": "Rango",
+      "statusLabel": "Estado",
+      "allRanks": "Todos los Rangos",
+      "allStatuses": "Todos los Estados"
+    },
+    "table": {
+      "id": "ID",
+      "name": "Nombre",
+      "rank": "Rango",
+      "role": "Función",
+      "unit": "Unidad",
+      "status": "Estado",
+      "actions": "Acciones",
+      "actionsAria": {
+        "view": "Ver detalles de {name}",
+        "edit": "Editar registro de {name}",
+        "delete": "Eliminar {name} del registro"
+      }
+    },
+    "empty": {
+      "title": "Ningún personal coincide con tus filtros",
+      "subtitle": "Intenta ajustar tu término de búsqueda, rango o filtro de estado."
+    },
+    "modal": {
+      "title": "Registro de Personal",
+      "editTitle": "Editar Registro de Personal",
+      "close": "Cerrar diálogo",
+      "cancel": "Cancelar",
+      "save": "Guardar cambios",
+      "fields": {
+        "name": "Nombre Completo",
+        "rank": "Rango",
+        "role": "Función",
+        "unit": "Unidad",
+        "status": "Estado"
+      }
+    },
+    "stats": {
+      "labels": [
+        "Total Personnel",
+        "Active Duty",
+        "Deployed",
+        "On Leave"
+      ]
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Sistema de Comando de Organización del Ejército",
+      "title": "Comando unificado para personal, armas y vehículos",
+      "subtitle": "Un sistema seguro para administradores, oficiales y personal general para gestionar registros de servicio, inventario de armería y la flota de vehículos desde un único panel.",
+      "primaryCta": "Acceder al Panel",
+      "secondaryCta": "Ver Personal",
+      "statusEyebrow": "Instantánea del Sistema",
+      "statusReadinessLabel": "Preparación de la Unidad",
+      "statusReadinessValue": "Operacional",
+      "statusAccessLabel": "Control de Acceso",
+      "statusAccessValue": "Basado en roles",
+      "statusAuditLabel": "Registro de Auditoría",
+      "statusAuditValue": "Habilitado"
+    },
+    "capabilities": {
+      "eyebrow": "Capacidades Principales",
+      "title": "Todo lo que tu unidad necesita rastrear, en un solo lugar",
+      "subtitle": "Reemplaza hojas de cálculo dispersas y registros en papel con un único sistema diseñado para la forma en que una unidad del ejército realmente opera.",
+      "items": [
+        {
+          "title": "Personnel Records",
+          "description": "Maintain service records, assignments, training status, and contact details for every member of the unit."
+        },
+        {
+          "title": "Weapons Inventory",
+          "description": "Track serial numbers, issuance history, maintenance status, and chain of custody for every weapon in the armory."
+        },
+        {
+          "title": "Vehicle Fleet",
+          "description": "Log service schedules, fuel usage, and current assignments across trucks, transports, and support vehicles."
+        },
+        {
+          "title": "Readiness & Reporting",
+          "description": "Roll up unit status, inspection history, and equipment condition into reports that are always audit-ready."
+        }
+      ]
+    },
+    "roles": {
+      "eyebrow": "Niveles de Acceso",
+      "title": "Diseñado para cada rango y responsabilidad",
+      "subtitle": "Cada cuenta está limitada exactamente a lo que esa persona necesita ver y gestionar, para que los registros sensibles permanezcan protegidos.",
+      "items": [
+        {
+          "role": "Administrators",
+          "description": "Configure the system, manage user accounts and permissions, and oversee the full audit log.",
+          "access": "Full access"
+        },
+        {
+          "role": "Officers",
+          "description": "Manage unit rosters, assign equipment, and submit readiness reports for their command.",
+          "access": "Unit-level access"
+        },
+        {
+          "role": "General Staff",
+          "description": "View personal service records, assigned equipment, and upcoming training schedules.",
+          "access": "Personal access"
+        }
+      ]
+    },
+    "modules": {
+      "eyebrow": "Módulos del Sistema",
+      "title": "Accede directamente a los registros que administras",
+      "subtitle": "Cada módulo está diseñado específicamente para una parte diferente de las operaciones de la unidad, desde el personal hasta el armería y el parque de vehículos.",
+      "items": [
+        {
+          "title": "Personnel Management",
+          "description": "Search, update, and review service records for every member of the unit in one roster.",
+          "cta": "Open Personnel"
+        },
+        {
+          "title": "Weapons Inventory",
+          "description": "Monitor armory stock, issuance, and maintenance status down to the individual serial number.",
+          "cta": "Open Weapons Inventory"
+        },
+        {
+          "title": "Command Dashboard",
+          "description": "See unit readiness, recent activity, and outstanding tasks across personnel and equipment at a glance.",
+          "cta": "Open Dashboard"
+        }
+      ]
+    },
+    "security": {
+      "eyebrow": "Seguridad y Cumplimiento",
+      "title": "Diseñado para proteger información sensible de la unidad",
+      "subtitle": "Cada acción en el sistema está limitada, registrada y recuperable, para que el mando siempre sepa quién accedió a qué y cuándo.",
+      "items": [
+        {
+          "title": "Role-based access control",
+          "description": "Users only see the records and tools assigned to their rank and responsibility."
+        },
+        {
+          "title": "Full audit trail",
+          "description": "Every change to a personnel, weapon, or vehicle record is time-stamped and attributed."
+        },
+        {
+          "title": "Secure records",
+          "description": "Service records and armory data are protected behind authenticated, role-scoped access."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Centraliza los registros de tu unidad en un único sistema",
+      "subtitle": "Inicia sesión para gestionar personal, armas y vehículos desde un único panel de control.",
+      "primaryCta": "Iniciar sesión",
+      "secondaryCta": "Explorar Panel"
+    }
+  },
+  "weapons": {
+    "header": {
+      "eyebrow": "Inventario de Armas",
+      "title": "Registra cada arma, su estado y quién la tiene",
+      "subtitle": "Busca en el registro del armería, revisa el estado de servicio de un vistazo y mantén los registros de mantenimiento actualizados para oficiales y personal de estado mayor."
+    },
+    "stats": {
+      "total": "Armas totales",
+      "operational": "Operativas",
+      "needsRepair": "Necesita reparación",
+      "assigned": "Asignadas a personal"
+    },
+    "filters": {
+      "searchLabel": "Buscar armas",
+      "searchPlaceholder": "Buscar por tipo, número de serie o titular",
+      "allConditions": "Todos los estados"
+    },
+    "table": {
+      "type": "Tipo",
+      "serial": "Número de serie",
+      "condition": "Estado",
+      "assignedTo": "Asignada a",
+      "actions": "Acciones",
+      "viewButton": "Ver",
+      "editButton": "Editar",
+      "viewAria": "Ver detalles de {type}",
+      "editAria": "Editar detalles de {type}",
+      "empty": "Ningún arma coincide con tu búsqueda o filtro."
+    },
+    "maintenance": {
+      "title": "Registro de mantenimiento",
+      "subtitle": "Historial de servicio para {type} ({serial})",
+      "noSelection": "Selecciona un arma del inventario anterior para ver su historial.",
+      "addButton": "Registrar mantenimiento",
+      "formTitle": "Nueva entrada de mantenimiento",
+      "dateLabel": "Fecha",
+      "technicianLabel": "Técnico",
+      "descriptionLabel": "Descripción",
+      "cancelButton": "Cancelar",
+      "submitLabel": "Guardar entrada",
+      "emptyState": "No hay registros de mantenimiento en archivo para esta arma aún.",
+      "byLine": "Revisado por {technician}"
+    },
+    "modal": {
+      "title": "Editar registro de arma",
+      "closeLabel": "Cerrar diálogo",
+      "typeLabel": "Tipo de arma",
+      "serialLabel": "Número de serie",
+      "conditionLabel": "Condición",
+      "assignedToLabel": "Asignado a",
+      "cancelButton": "Cancelar",
+      "saveButton": "Guardar cambios"
+    }
+  },
+  "vehicles": {
+    "header": {
+      "eyebrow": "Flota de vehículos",
+      "title": "Mantén cada vehículo listo para misiones",
+      "subtitle": "Monitorea el parque automotor, rastrea asignaciones por unidad y mantente adelante del servicio programado en camiones, transportes y vehículos de apoyo."
+    },
+    "stats": {
+      "total": "Vehículos totales",
+      "operational": "Operacional",
+      "needsService": "Necesita servicio",
+      "assigned": "Asignado a una unidad"
+    },
+    "filters": {
+      "searchLabel": "Buscar vehículos",
+      "searchPlaceholder": "Buscar por tipo, placa o unidad",
+      "allConditions": "Todas las condiciones"
+    },
+    "table": {
+      "type": "Tipo",
+      "plate": "Placa / número de casco",
+      "condition": "Condición",
+      "assignedTo": "Asignado a",
+      "mileage": "Kilometraje",
+      "actions": "Acciones",
+      "viewButton": "Ver",
+      "editButton": "Editar",
+      "viewAria": "Ver detalles de {type}",
+      "editAria": "Editar detalles de {type}",
+      "empty": "Ningún vehículo coincide con tu búsqueda o filtro."
+    },
+    "maintenance": {
+      "title": "Registro de servicio",
+      "subtitle": "Historial de servicio para {type} ({plate})",
+      "noSelection": "Selecciona un vehículo de la flota anterior para ver su historial de servicio.",
+      "addButton": "Registrar servicio",
+      "formTitle": "Nueva entrada de servicio",
+      "dateLabel": "Fecha",
+      "technicianLabel": "Técnico",
+      "descriptionLabel": "Descripción",
+      "cancelButton": "Cancelar",
+      "submitLabel": "Guardar entrada",
+      "emptyState": "No hay registros de servicio en archivo para este vehículo aún.",
+      "byLine": "Servicio realizado por {technician}"
+    },
+    "modal": {
+      "title": "Editar registro de vehículo",
+      "closeLabel": "Cerrar diálogo",
+      "typeLabel": "Tipo de vehículo",
+      "plateLabel": "Placa / número de casco",
+      "conditionLabel": "Condición",
+      "assignedToLabel": "Asignado a",
+      "mileageLabel": "Kilometraje (mi)",
+      "cancelButton": "Cancelar",
+      "saveButton": "Guardar cambios"
+    }
+  },
+  "reports": {
+    "header": {
+      "eyebrow": "Reportes y Auditoría",
+      "title": "Generar reportes y revisar el registro de auditoría",
+      "subtitle": "Crea reportes personalizados en todo el personal y equipo, luego expórtalos, o revisa cada acción registrada en toda la organización."
+    },
+    "generator": {
+      "title": "Generador de reportes",
+      "subtitle": "Selecciona un tipo de reporte, rango de fechas y formato, luego genéralo para descargar.",
+      "typeLabel": "Tipo de reporte",
+      "rangeLabel": "Rango de fechas",
+      "formatLabel": "Formato",
+      "generateButton": "Generar reporte",
+      "generatingLabel": "Generando...",
+      "successMessage": "El reporte {type} para {range} está listo para descargar como {format}.",
+      "types": [
+        "Personnel Roster",
+        "Weapons Inventory",
+        "Vehicle Fleet",
+        "Maintenance Summary"
+      ],
+      "ranges": [
+        "Last 7 days",
+        "Last 30 days",
+        "This quarter",
+        "Year to date"
+      ],
+      "formats": [
+        "PDF",
+        "CSV",
+        "Excel"
+      ]
+    },
+    "summary": {
+      "title": "Actividad de reportes",
+      "items": [
+        {
+          "label": "Reports generated this month",
+          "value": "38"
+        },
+        {
+          "label": "Scheduled reports",
+          "value": "6"
+        },
+        {
+          "label": "Audit entries logged today",
+          "value": "112"
+        }
+      ]
+    },
+    "audit": {
+      "title": "Registro de auditoría",
+      "subtitle": "Cada acción de crear, actualizar y eliminar en registros de personal y equipo.",
+      "columns": {
+        "timestamp": "Marca de tiempo",
+        "user": "Usuario",
+        "action": "Acción",
+        "target": "Objetivo",
+        "status": "Estado"
+      },
+      "empty": "No hay entradas de auditoría que coincidan con tus filtros.",
+      "items": [
+        {
+          "id": "al1",
+          "timestamp": "2024-05-20 08:14",
+          "user": "Maj. R. Keane",
+          "action": "Transferred weapon",
+          "target": "M4 Carbine SN-48217",
+          "status": "Completed"
+        },
+        {
+          "id": "al2",
+          "timestamp": "2024-05-20 07:52",
+          "user": "Sgt. L. Osei",
+          "action": "Updated vehicle record",
+          "target": "HV-12",
+          "status": "Completed"
+        },
+        {
+          "id": "al3",
+          "timestamp": "2024-05-19 16:30",
+          "user": "Capt. D. Marsh",
+          "action": "Approved personnel transfer",
+          "target": "Pvt. T. Whitfield",
+          "status": "Completed"
+        },
+        {
+          "id": "al4",
+          "timestamp": "2024-05-19 13:05",
+          "user": "Admin",
+          "action": "Ran full inventory audit",
+          "target": "Armory B",
+          "status": "Completed"
+        },
+        {
+          "id": "al5",
+          "timestamp": "2024-05-19 09:48",
+          "user": "Lt. A. Novak",
+          "action": "Flagged maintenance",
+          "target": "Transport Unit 8",
+          "status": "Pending review"
+        },
+        {
+          "id": "al6",
+          "timestamp": "2024-05-18 17:22",
+          "user": "Col. J. Hart",
+          "action": "Signed off readiness report",
+          "target": "Alpha Company",
+          "status": "Completed"
+        }
+      ]
+    },
+    "export": {
+      "title": "Opciones de exportación",
+      "subtitle": "Descarga el reporte actual o registro de auditoría en el formato que tu comando requiere.",
+      "items": [
+        {
+          "label": "Export as PDF",
+          "format": "pdf"
+        },
+        {
+          "label": "Export as CSV",
+          "format": "csv"
+        },
+        {
+          "label": "Export as Excel",
+          "format": "xlsx"
+        }
+      ]
+    }
+  },
+  "settings": {
+    "header": {
+      "eyebrow": "Configuración del Sistema",
+      "title": "Configura roles, acceso y comportamiento del sistema",
+      "subtitle": "Administra quién puede hacer qué, establece valores predeterminados en toda la organización y controla cuánto tiempo se retiene el historial de auditoría."
+    },
+    "roles": {
+      "title": "Gestión de roles",
+      "subtitle": "Cada rol controla qué módulos puede ver o editar un usuario en todo el sistema.",
+      "table": {
+        "role": "Rol",
+        "permissions": "Permisos",
+        "users": "Usuarios",
+        "actions": "Acciones",
+        "editButton": "Editar"
+      },
+      "editing": "Editando {role}. Los cambios de permisos se guardan localmente en esta vista previa.",
+      "items": [
+        {
+          "role": "Administrator",
+          "permissions": "Full access to all modules and settings",
+          "users": "4"
+        },
+        {
+          "role": "Officer",
+          "permissions": "Manage personnel, weapons, and vehicles for assigned unit",
+          "users": "26"
+        },
+        {
+          "role": "General Staff",
+          "permissions": "View personal records and assigned equipment",
+          "users": "1,254"
+        }
+      ]
+    },
+    "system": {
+      "title": "Configuración del sistema",
+      "subtitle": "Estos valores predeterminados se aplican en todo el panel, informes y notificaciones.",
+      "orgNameLabel": "Nombre de la organización",
+      "contactEmailLabel": "Correo electrónico de contacto principal",
+      "timezoneLabel": "Zona horaria predeterminada",
+      "maintenanceIntervalLabel": "Intervalo de mantenimiento predeterminado (días)",
+      "saveButton": "Guardar configuración",
+      "savedMessage": "Configuración del sistema guardada."
+    },
+    "audit": {
+      "title": "Configuración de auditoría",
+      "subtitle": "Controla cuánto tiempo se conservan los registros de auditoría y cuándo se activan las alertas.",
+      "retentionLabel": "Período de retención (días)",
+      "sensitivityLabel": "Sensibilidad de alertas",
+      "notifyLabel": "Enviar correo electrónico en eventos de alta gravedad",
+      "saveButton": "Guardar configuración de auditoría",
+      "savedMessage": "Configuración de auditoría guardada.",
+      "sensitivityOptions": [
+        "Low",
+        "Standard",
+        "High"
+      ]
+    },
+    "menu": {
+      "items": [
+        {
+          "key": "roles",
+          "label": "Role management",
+          "description": "Permissions by rank and responsibility"
+        },
+        {
+          "key": "system",
+          "label": "System configuration",
+          "description": "Organization defaults and contacts"
+        },
+        {
+          "key": "audit",
+          "label": "Audit settings",
+          "description": "Logging retention and sensitivity"
+        }
+      ]
+    }
+  },
+  "dashboard": {
+    "sidebar": {
+      "title": "Comando de Organización Militar",
+      "dashboard": "Panel",
+      "personnel": "Personal",
+      "weapons": "Armas",
+      "vehicles": "Vehículos",
+      "reports": "Informes",
+      "settings": "Configuración",
+      "comingSoon": "Próximamente",
+      "open": "Abrir menú de navegación",
+      "close": "Cerrar menú de navegación"
+    },
+    "hero": {
+      "eyebrow": "Descripción General del Comando",
+      "title": "Panel operativo",
+      "subtitle": "Una vista unificada de la disponibilidad del personal, responsabilidad de armas, estado de vehículos y alertas de mantenimiento en todas las unidades."
+    },
+    "stats": {
+      "title": "Resumen de la unidad",
+      "items": [
+        {
+          "icon": "users",
+          "value": "1,284",
+          "label": "Active personnel"
+        },
+        {
+          "icon": "weapons",
+          "value": "3,962",
+          "label": "Weapons in inventory"
+        },
+        {
+          "icon": "vehicles",
+          "value": "214",
+          "label": "Vehicles in fleet"
+        },
+        {
+          "icon": "alerts",
+          "value": "7",
+          "label": "Maintenance alerts"
+        }
+      ]
+    },
+    "alerts": {
+      "title": "Alertas que requieren atención",
+      "dismiss": "Descartar alerta",
+      "empty": "Sin alertas activas. Todas las unidades reportan estado normal.",
+      "items": [
+        {
+          "id": "a1",
+          "severity": "high",
+          "message": "Armory B inventory count overdue by 2 days",
+          "time": "2h ago"
+        },
+        {
+          "id": "a2",
+          "severity": "medium",
+          "message": "Vehicle fleet unit HV-12 is due for scheduled service",
+          "time": "5h ago"
+        },
+        {
+          "id": "a3",
+          "severity": "medium",
+          "message": "3 personnel certifications are expiring this month",
+          "time": "1d ago"
+        },
+        {
+          "id": "a4",
+          "severity": "low",
+          "message": "New recruit onboarding batch is pending review",
+          "time": "1d ago"
+        }
+      ]
+    },
+    "quickActions": {
+      "title": "Acciones rápidas",
+      "subtitle": "Accede directamente a las herramientas que usas más.",
+      "items": [
+        {
+          "icon": "users",
+          "label": "Manage personnel",
+          "href": "/personnel"
+        },
+        {
+          "icon": "weapons",
+          "label": "Weapons inventory",
+          "href": "/weapons"
+        },
+        {
+          "icon": "vehicles",
+          "label": "Vehicle fleet",
+          "href": "/vehicles"
+        },
+        {
+          "icon": "reports",
+          "label": "Generate reports",
+          "href": "/reports"
+        }
+      ]
+    },
+    "activity": {
+      "title": "Actividad reciente",
+      "subtitle": "Las últimas acciones registradas en toda la organización.",
+      "items": [
+        {
+          "id": "1",
+          "actor": "Maj. R. Keane",
+          "action": "logged a weapons transfer to",
+          "target": "3rd Battalion Armory",
+          "time": "12m ago"
+        },
+        {
+          "id": "2",
+          "actor": "Sgt. L. Osei",
+          "action": "updated the service record for vehicle",
+          "target": "HV-12",
+          "time": "47m ago"
+        },
+        {
+          "id": "3",
+          "actor": "Capt. D. Marsh",
+          "action": "approved a personnel transfer for",
+          "target": "Pvt. T. Whitfield",
+          "time": "1h ago"
+        },
+        {
+          "id": "4",
+          "actor": "Admin",
+          "action": "completed a full inventory audit of",
+          "target": "Armory B",
+          "time": "3h ago"
+        },
+        {
+          "id": "5",
+          "actor": "Lt. A. Novak",
+          "action": "flagged maintenance on",
+          "target": "Transport Unit 8",
+          "time": "6h ago"
+        },
+        {
+          "id": "6",
+          "actor": "Col. J. Hart",
+          "action": "signed off on the weekly readiness report for",
+          "target": "Alpha Company",
+          "time": "9h ago"
+        }
+      ]
+    }
+  }
+}
